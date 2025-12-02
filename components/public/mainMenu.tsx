@@ -10,7 +10,13 @@ function PublicMainMenu() {
       <div className="my-container">
         <div className="flex items-center">
           <Link href={"/"}>
-            <Image src={"/logo.svg"} alt="my-logo" width={160} height={60} />
+            <Image
+              src={"/logo.svg"}
+              alt="my-logo"
+              width={160}
+              height={60}
+              className="w-40 h-auto"
+            />
           </Link>
           <ProductSearchForm />
           <div>
