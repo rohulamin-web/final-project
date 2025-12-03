@@ -3,10 +3,11 @@ import Link from "next/link";
 import ProductSearchForm from "../searchForm";
 import { GitCompareArrows, Heart } from "lucide-react";
 import ProductCart from "../productCart";
+import MainMenuMobile from "./mainMenuMobile";
 
 function PublicMainMenu() {
   return (
-    <div className="py-4">
+    <div className="py-4 relative">
       <div className="my-container">
         <div className="flex items-center">
           <Link href={"/"}>
@@ -18,26 +19,37 @@ function PublicMainMenu() {
               className="w-40 h-auto"
             />
           </Link>
-          <ProductSearchForm />
-          <div>
-            <div className="flex gap-12">
-              <Link
-                href={"/"}
-                className="flex flex-col justify-center items-center"
-              >
-                <GitCompareArrows size={22} />
-                <span className="text-xs">Compare</span>
-              </Link>
+          <div className="flex-1 hidden lg:flex">
+            <ProductSearchForm />
+            <div>
+              <div className="flex gap-12">
+                <Link
+                  href={"/"}
+                  className="flex flex-col relative justify-center items-center"
+                >
+                  <span className="absolute -top-1.5 right-0 bg-primary text-xs min-w-4 h-4 flex justify-center items-center rounded-full text-white">
+                    9
+                  </span>
+                  <GitCompareArrows size={22} />
+                  <span className="text-xs">Compare</span>
+                </Link>
 
-              <Link
-                href={"/"}
-                className="flex flex-col justify-center items-center"
-              >
-                <Heart size={22} />
-                <span className="text-xs">Wishlist</span>
-              </Link>
-              <ProductCart />
+                <Link
+                  href={"/"}
+                  className="flex flex-col relative justify-center items-center"
+                >
+                  <span className="absolute -top-1.5 right-0 bg-primary text-xs min-w-4 h-4 flex justify-center items-center rounded-full text-white">
+                    9
+                  </span>
+                  <Heart size={22} />
+                  <span className="text-xs">Wishlist</span>
+                </Link>
+                <ProductCart />
+              </div>
             </div>
+          </div>
+          <div className="flex-1 lg:hidden">
+            <MainMenuMobile />
           </div>
         </div>
       </div>

@@ -1,34 +1,11 @@
+/* eslint-disable @typescript-eslint/no-explicit-any */
 "use client";
 
-import { Search, Star } from "lucide-react";
+import { Search } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import StarGroup from "./starGroup";
 import { useEffect, useState } from "react";
-
-const searchData = [
-  {
-    id: 1,
-    title: "BREYLEE facial mask hyaluronic acid...",
-    image: "https://placehold.co/600x400",
-    ratting: 3,
-    price: 150,
-  },
-  {
-    id: 2,
-    title: "BREYLEE facial mask hyaluronic acid...",
-    image: "https://placehold.co/600x400",
-    ratting: 4,
-    price: 120,
-  },
-  {
-    id: 3,
-    title: "BREYLEE facial mask hyaluronic acid...",
-    image: "https://placehold.co/600x400",
-    ratting: 5,
-    price: 100,
-  },
-];
 
 function ProductSearchForm() {
   const [text, setText] = useState("");
@@ -61,7 +38,7 @@ function ProductSearchForm() {
           type="text"
         />
         <button className="absolute top-1/2 -translate-1/2 right-3 cursor-pointer hover:text-primary">
-          <Search />
+          <Search className="opacity-50" />
         </button>
         {text && (
           <div className="absolute top-full left-0 w-full  border flex flex-col justify-between">
@@ -70,7 +47,7 @@ function ProductSearchForm() {
                 <div className="text-center py-5">No Data found</div>
               )}
 
-              {searchData.map((item) => (
+              {searchData.map((item: any) => (
                 <div className="flex mb-3 pb-3 border-b " key={item.id}>
                   <div className="w-24">
                     <Image
