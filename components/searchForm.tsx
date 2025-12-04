@@ -41,7 +41,7 @@ function ProductSearchForm() {
           <Search className="opacity-50" />
         </button>
         {text && (
-          <div className="absolute top-full left-0 w-full  border flex flex-col justify-between">
+          <div className="absolute z-2 bg-white top-full left-0 w-full  border flex flex-col justify-between">
             <div className="p-3 h-78 overflow-y-scroll">
               {searchData.length == 0 && (
                 <div className="text-center py-5">No Data found</div>
