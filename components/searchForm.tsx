@@ -26,7 +26,6 @@ function ProductSearchForm() {
 
     return () => clearTimeout(timer);
   }, [text]);
-  console.log(searchData);
 
   return (
     <div className="px-6 flex-1">

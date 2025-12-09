@@ -11,7 +11,7 @@ function ProductCart() {
 
   return (
     <div className="flex flex-col justify-center items-center relative">
-      <Link href={"/"} onMouseEnter={() => setActive(true)}>
+      <Link href={"/"} onClick={() => setActive(true)}>
         <span className="absolute -top-1.5 -right-2.5 bg-primary text-xs min-w-4 h-4 flex justify-center items-center rounded-full text-white">
           9
         </span>
