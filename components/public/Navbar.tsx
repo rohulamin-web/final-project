@@ -146,7 +146,7 @@ export default function Navbar() {
                     <ChevronDown className="w-4 mt-1.5" />
                   </Link>
                   <ul
-                    className="bg-white group-hover:opacity-100 group-hover:visible p-3 opacity-0 invisible shadow-xl absolute top-full left-0 w-40 border-t-3 border-t-primary
+                    className="bg-white group-hover:opacity-100 group-hover:visible p-3 opacity-0 invisible shadow-xl absolute z-1 top-full left-0 w-40 border-t-3 border-t-primary
                 -t"
                   >
                     <li>
