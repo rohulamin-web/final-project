@@ -42,6 +42,7 @@
   --radius-lg: var(--radius);
   --radius-xl: calc(var(--radius) + 4px);
 }
+
 :root {
   --radius: 0.65rem;
   --background: oklch(1 0 0);
@@ -75,6 +76,7 @@
   --sidebar-accent-foreground: oklch(0.21 0.006 285.885);
   --sidebar-border: oklch(0.92 0.004 286.32);
   --sidebar-ring: oklch(0.841 0.238 128.85);
+  --color-body: #505050;
 }
 
 .dark {
@@ -113,14 +115,16 @@
 
 @layer base {
   * {
-    @apply border-border outline-ring/50 text-[#505050];
+    @apply border-border outline-ring/50;
   }
   body {
     @apply bg-background text-foreground;
   }
+
   .my-container {
     @apply max-w-6xl mx-auto px-4;
   }
+
   .btn-animate {
     @apply relative z-1 hover:text-white before:w-full before:h-full before:absolute before:top-0 before:left-0 before:bg-black before:-z-1 before:scale-x-0 hover:before:scale-x-100 before:duration-300 before:origin-left overflow-hidden;
   }

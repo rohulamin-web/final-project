@@ -53,7 +53,7 @@ export default function CountDown({
   return (
     <>
       {variation === "rounded" ? (
-        <div className="bg-primary text-sm px-3 py-0.5 rounded-2xl flex justify-center items-center gap-x-1.5 text-white">
+        <div className="bg-primary text-sm px-3 py-0.5 rounded-2xl flex justify-center items-center gap-x-1.5">
           <span>
             {count.days} <span className="text-xs">Days</span>
           </span>
