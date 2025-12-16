@@ -7,7 +7,7 @@ import {
   CarouselPrevious,
 } from "@/components/ui/carousel";
 
-export default function PopularCategoriesSlider() {
+export default function PopularItemSlider() {
   return (
     <div className="my-container">
       <Carousel
