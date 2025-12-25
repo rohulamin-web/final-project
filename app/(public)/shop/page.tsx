@@ -2,14 +2,11 @@ import CommonFilter from '@/components/pages/shop/commonFilter'
 import FilterByCategory from '@/components/pages/shop/filterByCategory'
 import FilterByPrice from '@/components/pages/shop/filterByPrice'
 import ProductFilterTop from '@/components/pages/shop/productFilterTop'
+import ProductList from '@/components/pages/shop/productList'
 import PageBreadcrumb from '@/components/share/pageBreadcrumb'
 import { IBreadcrumb } from '@/type/type'
 
-export default async function ShopPage({ searchParams }: { searchParams: Promise<{ filter: string }> }) {
-  console.log(await searchParams)
-
-  const { filter } = await searchParams
-
+export default async function ShopPage() {
   const pages: IBreadcrumb[] = [
     {
       label: 'Shop',
@@ -21,7 +18,7 @@ export default async function ShopPage({ searchParams }: { searchParams: Promise
     <>
       <PageBreadcrumb pages={pages} />
       <ProductFilterTop />
-      <div className='grid grid-cols-4 my-container'>
+      <div className='grid grid-cols-4 gap-4 my-container'>
         <div className='col-span-1'>
           <div className='bg-white p-4 mb-5'>
             <h3 className='font-semibold text-xl border-b-2 pb-2'>Shop Categories</h3>
@@ -51,7 +48,9 @@ export default async function ShopPage({ searchParams }: { searchParams: Promise
           </div>
         </div>
 
-        <div className='col-span-3'></div>
+        <div className='col-span-3'>
+          <ProductList />
+        </div>
       </div>
     </>
   )
